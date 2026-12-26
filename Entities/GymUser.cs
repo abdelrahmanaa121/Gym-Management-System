@@ -2,7 +2,7 @@
 
 namespace Gym_Management_System.Entities
 {
-    public abstract class GymUser
+    public abstract class GymUser:BaseEntity
     {
         public string Name { get; set; } = null!;
         public string Email { get; set; } = null!;
